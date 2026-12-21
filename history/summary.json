@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 208,
     "timeDay": 129,
-    "timeWeek": 194,
-    "timeMonth": 163,
+    "timeWeek": 188,
+    "timeMonth": 159,
     "timeYear": 154,
     "dailyMinutesDown": {}
   },
@@ -30,8 +30,8 @@
     "uptimeYear": "100.00%",
     "time": 191,
     "timeDay": 117,
-    "timeWeek": 200,
-    "timeMonth": 218,
+    "timeWeek": 198,
+    "timeMonth": 216,
     "timeYear": 197,
     "dailyMinutesDown": {}
   },
@@ -48,8 +48,8 @@
     "uptimeYear": "99.55%",
     "time": 701,
     "timeDay": 461,
-    "timeWeek": 658,
-    "timeMonth": 658,
+    "timeWeek": 631,
+    "timeMonth": 651,
     "timeYear": 688,
     "dailyMinutesDown": {
       "2025-12-22": 35,
@@ -98,8 +98,8 @@
     "uptimeYear": "99.99%",
     "time": 338,
     "timeDay": 299,
-    "timeWeek": 398,
-    "timeMonth": 344,
+    "timeWeek": 381,
+    "timeMonth": 335,
     "timeYear": 335,
     "dailyMinutesDown": {
       "2026-04-10": 32
@@ -110,19 +110,18 @@
     "url": "https://catalogo-vpfe.dian.gov.co/User/Login",
     "icon": "https://icons.duckduckgo.com/ip3/catalogo-vpfe.dian.gov.co.ico",
     "slug": "produccion",
-    "status": "up",
+    "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "98.15%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "97.83%",
+    "uptimeMonth": "99.57%",
+    "uptimeYear": "97.84%",
     "time": 280,
-    "timeDay": 194,
-    "timeWeek": 404,
-    "timeMonth": 355,
+    "timeDay": 135,
+    "timeWeek": 342,
+    "timeMonth": 342,
     "timeYear": 271,
     "dailyMinutesDown": {
-      "2026-06-21": 72,
       "2026-06-23": 319,
       "2026-06-24": 91,
       "2026-06-25": 476,
@@ -176,7 +175,8 @@
       "2026-10-21": 346,
       "2026-10-25": 172,
       "2026-10-30": 33,
-      "2026-12-19": 186
+      "2026-12-19": 186,
+      "2026-12-21": 0
     }
   }
 ]
