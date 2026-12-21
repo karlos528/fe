@@ -12,9 +12,9 @@
     "uptimeYear": "100.00%",
     "time": 208,
     "timeDay": 138,
-    "timeWeek": 180,
-    "timeMonth": 166,
-    "timeYear": 224,
+    "timeWeek": 203,
+    "timeMonth": 164,
+    "timeYear": 154,
     "dailyMinutesDown": {}
   },
   {
@@ -30,9 +30,9 @@
     "uptimeYear": "100.00%",
     "time": 191,
     "timeDay": 151,
-    "timeWeek": 192,
-    "timeMonth": 231,
-    "timeYear": 197,
+    "timeWeek": 212,
+    "timeMonth": 221,
+    "timeYear": 198,
     "dailyMinutesDown": {}
   },
   {
@@ -48,9 +48,9 @@
     "uptimeYear": "99.55%",
     "time": 701,
     "timeDay": 599,
-    "timeWeek": 663,
-    "timeMonth": 662,
-    "timeYear": 688,
+    "timeWeek": 686,
+    "timeMonth": 665,
+    "timeYear": 689,
     "dailyMinutesDown": {
       "2025-12-22": 35,
       "2025-12-27": 63,
@@ -98,9 +98,9 @@
     "uptimeYear": "99.99%",
     "time": 338,
     "timeDay": 404,
-    "timeWeek": 380,
-    "timeMonth": 347,
-    "timeYear": 334,
+    "timeWeek": 412,
+    "timeMonth": 345,
+    "timeYear": 335,
     "dailyMinutesDown": {
       "2026-04-10": 32
     }
@@ -110,19 +110,18 @@
     "url": "https://catalogo-vpfe.dian.gov.co/User/Login",
     "icon": "https://icons.duckduckgo.com/ip3/catalogo-vpfe.dian.gov.co.ico",
     "slug": "produccion",
-    "status": "up",
-    "uptime": "99.55%",
-    "uptimeDay": "87.08%",
+    "status": "down",
+    "uptime": "99.56%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "98.15%",
-    "uptimeMonth": "99.58%",
-    "uptimeYear": "97.83%",
-    "time": 281,
-    "timeDay": 297,
-    "timeWeek": 420,
-    "timeMonth": 366,
+    "uptimeMonth": "99.57%",
+    "uptimeYear": "97.84%",
+    "time": 280,
+    "timeDay": 268,
+    "timeWeek": 418,
+    "timeMonth": 357,
     "timeYear": 271,
     "dailyMinutesDown": {
-      "2026-06-21": 72,
       "2026-06-23": 319,
       "2026-06-24": 91,
       "2026-06-25": 476,
@@ -176,7 +175,8 @@
       "2026-10-21": 346,
       "2026-10-25": 172,
       "2026-10-30": 33,
-      "2026-12-19": 186
+      "2026-12-19": 186,
+      "2026-12-21": 0
     }
   }
 ]
