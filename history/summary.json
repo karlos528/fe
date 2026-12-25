@@ -109,16 +109,16 @@
     "url": "https://catalogo-vpfe.dian.gov.co/User/Login",
     "icon": "https://icons.duckduckgo.com/ip3/catalogo-vpfe.dian.gov.co.ico",
     "slug": "produccion",
-    "status": "down",
-    "uptime": "99.53%",
-    "uptimeDay": "79.57%",
-    "uptimeWeek": "86.44%",
-    "uptimeMonth": "96.88%",
-    "uptimeYear": "97.68%",
-    "time": 278,
-    "timeDay": 276,
-    "timeWeek": 270,
-    "timeMonth": 331,
+    "status": "up",
+    "uptime": "99.51%",
+    "uptimeDay": "48.12%",
+    "uptimeWeek": "81.95%",
+    "uptimeMonth": "95.85%",
+    "uptimeYear": "97.59%",
+    "time": 279,
+    "timeDay": 305,
+    "timeWeek": 279,
+    "timeMonth": 334,
     "timeYear": 270,
     "dailyMinutesDown": {
       "2026-06-24": 91,
@@ -178,7 +178,7 @@
       "2026-12-21": 397,
       "2026-12-24": 453,
       "2026-12-23": 109,
-      "2026-12-25": 0
+      "2026-12-25": 453
     }
   }
 ]
